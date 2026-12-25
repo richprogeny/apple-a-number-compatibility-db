@@ -1,0 +1,2562 @@
+[
+  {
+    "path": "/airpods/a3531/",
+    "key": "a3531",
+    "cluster": "airpods",
+    "title": "A3531 • AirPods 5",
+    "badge": "Model identified",
+    "summary": "A3531 identifies AirPods 5. Earbud family • side unconfirmed.",
+    "spec": {
+      "Component": "Earbud family • side unconfirmed",
+      "Introduced": "2026",
+      "Connection": "USB-C on original case",
+      "Family numbers": "A3532, A3533",
+      "Case reference": "A3530"
+    },
+    "warning": "Separate the two AirPods 5 editions. A3530 and A3529 are for different sets.",
+    "steps": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the USB-C on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ],
+    "faq": [
+      {
+        "question": "Is A3531 enough to authenticate this listing?",
+        "answer": "No. A copied marking or screenshot is easy to reproduce. Ask for a live check and a return option before paying."
+      },
+      {
+        "question": "What should I compare with A3531?",
+        "answer": "Use the original family as a starting point: A3532, A3533. Check the charging arrangement separately: A3530. These are identification references, not a promise that two loose parts will pair."
+      },
+      {
+        "question": "Can I infer the side from this result?",
+        "answer": "No. Read the physical L or R marking on loose earbuds. Apple groups multiple identifiers together and this tool does not assign a side from list order."
+      }
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/109525"
+    ],
+    "a_number": "A3531",
+    "official_model_name": "AirPods 5",
+    "component_type": "Earbud family • side unconfirmed",
+    "release_year": 2026,
+    "port_type": "USB-C on original case",
+    "compatible_mate_a_numbers": [],
+    "family_numbers": [
+      "A3531",
+      "A3532",
+      "A3533"
+    ],
+    "compatible_case_a_numbers": [
+      "A3530"
+    ],
+    "incompatible_warning": "Separate the two AirPods 5 editions. A3530 and A3529 are for different sets.",
+    "where_to_find_number": "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+    "authenticity_checks": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the USB-C on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ]
+  },
+  {
+    "path": "/airpods/a3532/",
+    "key": "a3532",
+    "cluster": "airpods",
+    "title": "A3532 • AirPods 5",
+    "badge": "Model identified",
+    "summary": "A3532 identifies AirPods 5. Earbud family • side unconfirmed.",
+    "spec": {
+      "Component": "Earbud family • side unconfirmed",
+      "Introduced": "2026",
+      "Connection": "USB-C on original case",
+      "Family numbers": "A3531, A3533",
+      "Case reference": "A3530"
+    },
+    "warning": "Separate the two AirPods 5 editions. A3530 and A3529 are for different sets.",
+    "steps": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the USB-C on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ],
+    "faq": [
+      {
+        "question": "Is A3532 enough to authenticate this listing?",
+        "answer": "No. A copied marking or screenshot is easy to reproduce. Ask for a live check and a return option before paying."
+      },
+      {
+        "question": "What should I compare with A3532?",
+        "answer": "Use the original family as a starting point: A3531, A3533. Check the charging arrangement separately: A3530. These are identification references, not a promise that two loose parts will pair."
+      },
+      {
+        "question": "Can I infer the side from this result?",
+        "answer": "No. Read the physical L or R marking on loose earbuds. Apple groups multiple identifiers together and this tool does not assign a side from list order."
+      }
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/109525"
+    ],
+    "a_number": "A3532",
+    "official_model_name": "AirPods 5",
+    "component_type": "Earbud family • side unconfirmed",
+    "release_year": 2026,
+    "port_type": "USB-C on original case",
+    "compatible_mate_a_numbers": [],
+    "family_numbers": [
+      "A3531",
+      "A3532",
+      "A3533"
+    ],
+    "compatible_case_a_numbers": [
+      "A3530"
+    ],
+    "incompatible_warning": "Separate the two AirPods 5 editions. A3530 and A3529 are for different sets.",
+    "where_to_find_number": "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+    "authenticity_checks": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the USB-C on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ]
+  },
+  {
+    "path": "/airpods/a3533/",
+    "key": "a3533",
+    "cluster": "airpods",
+    "title": "A3533 • AirPods 5",
+    "badge": "Model identified",
+    "summary": "A3533 identifies AirPods 5. Earbud family • side unconfirmed.",
+    "spec": {
+      "Component": "Earbud family • side unconfirmed",
+      "Introduced": "2026",
+      "Connection": "USB-C on original case",
+      "Family numbers": "A3531, A3532",
+      "Case reference": "A3530"
+    },
+    "warning": "Separate the two AirPods 5 editions. A3530 and A3529 are for different sets.",
+    "steps": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the USB-C on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ],
+    "faq": [
+      {
+        "question": "Is A3533 enough to authenticate this listing?",
+        "answer": "No. A copied marking or screenshot is easy to reproduce. Ask for a live check and a return option before paying."
+      },
+      {
+        "question": "What should I compare with A3533?",
+        "answer": "Use the original family as a starting point: A3531, A3532. Check the charging arrangement separately: A3530. These are identification references, not a promise that two loose parts will pair."
+      },
+      {
+        "question": "Can I infer the side from this result?",
+        "answer": "No. Read the physical L or R marking on loose earbuds. Apple groups multiple identifiers together and this tool does not assign a side from list order."
+      }
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/109525"
+    ],
+    "a_number": "A3533",
+    "official_model_name": "AirPods 5",
+    "component_type": "Earbud family • side unconfirmed",
+    "release_year": 2026,
+    "port_type": "USB-C on original case",
+    "compatible_mate_a_numbers": [],
+    "family_numbers": [
+      "A3531",
+      "A3532",
+      "A3533"
+    ],
+    "compatible_case_a_numbers": [
+      "A3530"
+    ],
+    "incompatible_warning": "Separate the two AirPods 5 editions. A3530 and A3529 are for different sets.",
+    "where_to_find_number": "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+    "authenticity_checks": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the USB-C on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ]
+  },
+  {
+    "path": "/airpods/a3439/",
+    "key": "a3439",
+    "cluster": "airpods",
+    "title": "A3439 • AirPods 5 with Wireless Charging Case",
+    "badge": "Model identified",
+    "summary": "A3439 identifies AirPods 5 with Wireless Charging Case. Earbud family • side unconfirmed.",
+    "spec": {
+      "Component": "Earbud family • side unconfirmed",
+      "Introduced": "2026",
+      "Connection": "USB-C on original case",
+      "Family numbers": "A3440, A3441",
+      "Case reference": "A3529"
+    },
+    "warning": "Separate the two AirPods 5 editions. A3530 and A3529 are for different sets.",
+    "steps": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the USB-C on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ],
+    "faq": [
+      {
+        "question": "Is A3439 enough to authenticate this listing?",
+        "answer": "No. A copied marking or screenshot is easy to reproduce. Ask for a live check and a return option before paying."
+      },
+      {
+        "question": "What should I compare with A3439?",
+        "answer": "Use the original family as a starting point: A3440, A3441. Check the charging arrangement separately: A3529. These are identification references, not a promise that two loose parts will pair."
+      },
+      {
+        "question": "Can I infer the side from this result?",
+        "answer": "No. Read the physical L or R marking on loose earbuds. Apple groups multiple identifiers together and this tool does not assign a side from list order."
+      }
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/109525"
+    ],
+    "a_number": "A3439",
+    "official_model_name": "AirPods 5 with Wireless Charging Case",
+    "component_type": "Earbud family • side unconfirmed",
+    "release_year": 2026,
+    "port_type": "USB-C on original case",
+    "compatible_mate_a_numbers": [],
+    "family_numbers": [
+      "A3439",
+      "A3440",
+      "A3441"
+    ],
+    "compatible_case_a_numbers": [
+      "A3529"
+    ],
+    "incompatible_warning": "Separate the two AirPods 5 editions. A3530 and A3529 are for different sets.",
+    "where_to_find_number": "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+    "authenticity_checks": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the USB-C on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ]
+  },
+  {
+    "path": "/airpods/a3440/",
+    "key": "a3440",
+    "cluster": "airpods",
+    "title": "A3440 • AirPods 5 with Wireless Charging Case",
+    "badge": "Model identified",
+    "summary": "A3440 identifies AirPods 5 with Wireless Charging Case. Earbud family • side unconfirmed.",
+    "spec": {
+      "Component": "Earbud family • side unconfirmed",
+      "Introduced": "2026",
+      "Connection": "USB-C on original case",
+      "Family numbers": "A3439, A3441",
+      "Case reference": "A3529"
+    },
+    "warning": "Separate the two AirPods 5 editions. A3530 and A3529 are for different sets.",
+    "steps": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the USB-C on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ],
+    "faq": [
+      {
+        "question": "Is A3440 enough to authenticate this listing?",
+        "answer": "No. A copied marking or screenshot is easy to reproduce. Ask for a live check and a return option before paying."
+      },
+      {
+        "question": "What should I compare with A3440?",
+        "answer": "Use the original family as a starting point: A3439, A3441. Check the charging arrangement separately: A3529. These are identification references, not a promise that two loose parts will pair."
+      },
+      {
+        "question": "Can I infer the side from this result?",
+        "answer": "No. Read the physical L or R marking on loose earbuds. Apple groups multiple identifiers together and this tool does not assign a side from list order."
+      }
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/109525"
+    ],
+    "a_number": "A3440",
+    "official_model_name": "AirPods 5 with Wireless Charging Case",
+    "component_type": "Earbud family • side unconfirmed",
+    "release_year": 2026,
+    "port_type": "USB-C on original case",
+    "compatible_mate_a_numbers": [],
+    "family_numbers": [
+      "A3439",
+      "A3440",
+      "A3441"
+    ],
+    "compatible_case_a_numbers": [
+      "A3529"
+    ],
+    "incompatible_warning": "Separate the two AirPods 5 editions. A3530 and A3529 are for different sets.",
+    "where_to_find_number": "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+    "authenticity_checks": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the USB-C on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ]
+  },
+  {
+    "path": "/airpods/a3441/",
+    "key": "a3441",
+    "cluster": "airpods",
+    "title": "A3441 • AirPods 5 with Wireless Charging Case",
+    "badge": "Model identified",
+    "summary": "A3441 identifies AirPods 5 with Wireless Charging Case. Earbud family • side unconfirmed.",
+    "spec": {
+      "Component": "Earbud family • side unconfirmed",
+      "Introduced": "2026",
+      "Connection": "USB-C on original case",
+      "Family numbers": "A3439, A3440",
+      "Case reference": "A3529"
+    },
+    "warning": "Separate the two AirPods 5 editions. A3530 and A3529 are for different sets.",
+    "steps": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the USB-C on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ],
+    "faq": [
+      {
+        "question": "Is A3441 enough to authenticate this listing?",
+        "answer": "No. A copied marking or screenshot is easy to reproduce. Ask for a live check and a return option before paying."
+      },
+      {
+        "question": "What should I compare with A3441?",
+        "answer": "Use the original family as a starting point: A3439, A3440. Check the charging arrangement separately: A3529. These are identification references, not a promise that two loose parts will pair."
+      },
+      {
+        "question": "Can I infer the side from this result?",
+        "answer": "No. Read the physical L or R marking on loose earbuds. Apple groups multiple identifiers together and this tool does not assign a side from list order."
+      }
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/109525"
+    ],
+    "a_number": "A3441",
+    "official_model_name": "AirPods 5 with Wireless Charging Case",
+    "component_type": "Earbud family • side unconfirmed",
+    "release_year": 2026,
+    "port_type": "USB-C on original case",
+    "compatible_mate_a_numbers": [],
+    "family_numbers": [
+      "A3439",
+      "A3440",
+      "A3441"
+    ],
+    "compatible_case_a_numbers": [
+      "A3529"
+    ],
+    "incompatible_warning": "Separate the two AirPods 5 editions. A3530 and A3529 are for different sets.",
+    "where_to_find_number": "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+    "authenticity_checks": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the USB-C on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ]
+  },
+  {
+    "path": "/airpods/a3056/",
+    "key": "a3056",
+    "cluster": "airpods",
+    "title": "A3056 • AirPods 4 (ANC)",
+    "badge": "Model identified",
+    "summary": "A3056 identifies AirPods 4 (ANC). Earbud family • side unconfirmed.",
+    "spec": {
+      "Component": "Earbud family • side unconfirmed",
+      "Introduced": "2024",
+      "Connection": "USB-C on original case",
+      "Family numbers": "A3055, A3057",
+      "Case reference": "A3059"
+    },
+    "warning": "The standard and noise-cancelling AirPods 4 use different cases. A3058 belongs to the standard set and A3059 to ANC.",
+    "steps": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the USB-C on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ],
+    "faq": [
+      {
+        "question": "Is A3056 enough to authenticate this listing?",
+        "answer": "No. A copied marking or screenshot is easy to reproduce. Ask for a live check and a return option before paying."
+      },
+      {
+        "question": "What should I compare with A3056?",
+        "answer": "Use the original family as a starting point: A3055, A3057. Check the charging arrangement separately: A3059. These are identification references, not a promise that two loose parts will pair."
+      },
+      {
+        "question": "Can I infer the side from this result?",
+        "answer": "No. Read the physical L or R marking on loose earbuds. Apple groups multiple identifiers together and this tool does not assign a side from list order."
+      }
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/109525"
+    ],
+    "a_number": "A3056",
+    "official_model_name": "AirPods 4 (ANC)",
+    "component_type": "Earbud family • side unconfirmed",
+    "release_year": 2024,
+    "port_type": "USB-C on original case",
+    "compatible_mate_a_numbers": [],
+    "family_numbers": [
+      "A3056",
+      "A3055",
+      "A3057"
+    ],
+    "compatible_case_a_numbers": [
+      "A3059"
+    ],
+    "incompatible_warning": "The standard and noise-cancelling AirPods 4 use different cases. A3058 belongs to the standard set and A3059 to ANC.",
+    "where_to_find_number": "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+    "authenticity_checks": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the USB-C on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ]
+  },
+  {
+    "path": "/airpods/a3055/",
+    "key": "a3055",
+    "cluster": "airpods",
+    "title": "A3055 • AirPods 4 (ANC)",
+    "badge": "Model identified",
+    "summary": "A3055 identifies AirPods 4 (ANC). Earbud family • side unconfirmed.",
+    "spec": {
+      "Component": "Earbud family • side unconfirmed",
+      "Introduced": "2024",
+      "Connection": "USB-C on original case",
+      "Family numbers": "A3056, A3057",
+      "Case reference": "A3059"
+    },
+    "warning": "The standard and noise-cancelling AirPods 4 use different cases. A3058 belongs to the standard set and A3059 to ANC.",
+    "steps": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the USB-C on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ],
+    "faq": [
+      {
+        "question": "Is A3055 enough to authenticate this listing?",
+        "answer": "No. A copied marking or screenshot is easy to reproduce. Ask for a live check and a return option before paying."
+      },
+      {
+        "question": "What should I compare with A3055?",
+        "answer": "Use the original family as a starting point: A3056, A3057. Check the charging arrangement separately: A3059. These are identification references, not a promise that two loose parts will pair."
+      },
+      {
+        "question": "Can I infer the side from this result?",
+        "answer": "No. Read the physical L or R marking on loose earbuds. Apple groups multiple identifiers together and this tool does not assign a side from list order."
+      }
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/109525"
+    ],
+    "a_number": "A3055",
+    "official_model_name": "AirPods 4 (ANC)",
+    "component_type": "Earbud family • side unconfirmed",
+    "release_year": 2024,
+    "port_type": "USB-C on original case",
+    "compatible_mate_a_numbers": [],
+    "family_numbers": [
+      "A3056",
+      "A3055",
+      "A3057"
+    ],
+    "compatible_case_a_numbers": [
+      "A3059"
+    ],
+    "incompatible_warning": "The standard and noise-cancelling AirPods 4 use different cases. A3058 belongs to the standard set and A3059 to ANC.",
+    "where_to_find_number": "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+    "authenticity_checks": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the USB-C on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ]
+  },
+  {
+    "path": "/airpods/a3057/",
+    "key": "a3057",
+    "cluster": "airpods",
+    "title": "A3057 • AirPods 4 (ANC)",
+    "badge": "Model identified",
+    "summary": "A3057 identifies AirPods 4 (ANC). Earbud family • side unconfirmed.",
+    "spec": {
+      "Component": "Earbud family • side unconfirmed",
+      "Introduced": "2024",
+      "Connection": "USB-C on original case",
+      "Family numbers": "A3056, A3055",
+      "Case reference": "A3059"
+    },
+    "warning": "The standard and noise-cancelling AirPods 4 use different cases. A3058 belongs to the standard set and A3059 to ANC.",
+    "steps": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the USB-C on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ],
+    "faq": [
+      {
+        "question": "Is A3057 enough to authenticate this listing?",
+        "answer": "No. A copied marking or screenshot is easy to reproduce. Ask for a live check and a return option before paying."
+      },
+      {
+        "question": "What should I compare with A3057?",
+        "answer": "Use the original family as a starting point: A3056, A3055. Check the charging arrangement separately: A3059. These are identification references, not a promise that two loose parts will pair."
+      },
+      {
+        "question": "Can I infer the side from this result?",
+        "answer": "No. Read the physical L or R marking on loose earbuds. Apple groups multiple identifiers together and this tool does not assign a side from list order."
+      }
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/109525"
+    ],
+    "a_number": "A3057",
+    "official_model_name": "AirPods 4 (ANC)",
+    "component_type": "Earbud family • side unconfirmed",
+    "release_year": 2024,
+    "port_type": "USB-C on original case",
+    "compatible_mate_a_numbers": [],
+    "family_numbers": [
+      "A3056",
+      "A3055",
+      "A3057"
+    ],
+    "compatible_case_a_numbers": [
+      "A3059"
+    ],
+    "incompatible_warning": "The standard and noise-cancelling AirPods 4 use different cases. A3058 belongs to the standard set and A3059 to ANC.",
+    "where_to_find_number": "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+    "authenticity_checks": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the USB-C on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ]
+  },
+  {
+    "path": "/airpods/a3053/",
+    "key": "a3053",
+    "cluster": "airpods",
+    "title": "A3053 • AirPods 4",
+    "badge": "Model identified",
+    "summary": "A3053 identifies AirPods 4. Earbud family • side unconfirmed.",
+    "spec": {
+      "Component": "Earbud family • side unconfirmed",
+      "Introduced": "2024",
+      "Connection": "USB-C on original case",
+      "Family numbers": "A3050, A3054",
+      "Case reference": "A3058"
+    },
+    "warning": "The standard and noise-cancelling AirPods 4 use different cases. A3058 belongs to the standard set and A3059 to ANC.",
+    "steps": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the USB-C on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ],
+    "faq": [
+      {
+        "question": "Is A3053 enough to authenticate this listing?",
+        "answer": "No. A copied marking or screenshot is easy to reproduce. Ask for a live check and a return option before paying."
+      },
+      {
+        "question": "What should I compare with A3053?",
+        "answer": "Use the original family as a starting point: A3050, A3054. Check the charging arrangement separately: A3058. These are identification references, not a promise that two loose parts will pair."
+      },
+      {
+        "question": "Can I infer the side from this result?",
+        "answer": "No. Read the physical L or R marking on loose earbuds. Apple groups multiple identifiers together and this tool does not assign a side from list order."
+      }
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/109525"
+    ],
+    "a_number": "A3053",
+    "official_model_name": "AirPods 4",
+    "component_type": "Earbud family • side unconfirmed",
+    "release_year": 2024,
+    "port_type": "USB-C on original case",
+    "compatible_mate_a_numbers": [],
+    "family_numbers": [
+      "A3053",
+      "A3050",
+      "A3054"
+    ],
+    "compatible_case_a_numbers": [
+      "A3058"
+    ],
+    "incompatible_warning": "The standard and noise-cancelling AirPods 4 use different cases. A3058 belongs to the standard set and A3059 to ANC.",
+    "where_to_find_number": "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+    "authenticity_checks": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the USB-C on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ]
+  },
+  {
+    "path": "/airpods/a3050/",
+    "key": "a3050",
+    "cluster": "airpods",
+    "title": "A3050 • AirPods 4",
+    "badge": "Model identified",
+    "summary": "A3050 identifies AirPods 4. Earbud family • side unconfirmed.",
+    "spec": {
+      "Component": "Earbud family • side unconfirmed",
+      "Introduced": "2024",
+      "Connection": "USB-C on original case",
+      "Family numbers": "A3053, A3054",
+      "Case reference": "A3058"
+    },
+    "warning": "The standard and noise-cancelling AirPods 4 use different cases. A3058 belongs to the standard set and A3059 to ANC.",
+    "steps": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the USB-C on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ],
+    "faq": [
+      {
+        "question": "Is A3050 enough to authenticate this listing?",
+        "answer": "No. A copied marking or screenshot is easy to reproduce. Ask for a live check and a return option before paying."
+      },
+      {
+        "question": "What should I compare with A3050?",
+        "answer": "Use the original family as a starting point: A3053, A3054. Check the charging arrangement separately: A3058. These are identification references, not a promise that two loose parts will pair."
+      },
+      {
+        "question": "Can I infer the side from this result?",
+        "answer": "No. Read the physical L or R marking on loose earbuds. Apple groups multiple identifiers together and this tool does not assign a side from list order."
+      }
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/109525"
+    ],
+    "a_number": "A3050",
+    "official_model_name": "AirPods 4",
+    "component_type": "Earbud family • side unconfirmed",
+    "release_year": 2024,
+    "port_type": "USB-C on original case",
+    "compatible_mate_a_numbers": [],
+    "family_numbers": [
+      "A3053",
+      "A3050",
+      "A3054"
+    ],
+    "compatible_case_a_numbers": [
+      "A3058"
+    ],
+    "incompatible_warning": "The standard and noise-cancelling AirPods 4 use different cases. A3058 belongs to the standard set and A3059 to ANC.",
+    "where_to_find_number": "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+    "authenticity_checks": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the USB-C on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ]
+  },
+  {
+    "path": "/airpods/a3054/",
+    "key": "a3054",
+    "cluster": "airpods",
+    "title": "A3054 • AirPods 4",
+    "badge": "Model identified",
+    "summary": "A3054 identifies AirPods 4. Earbud family • side unconfirmed.",
+    "spec": {
+      "Component": "Earbud family • side unconfirmed",
+      "Introduced": "2024",
+      "Connection": "USB-C on original case",
+      "Family numbers": "A3053, A3050",
+      "Case reference": "A3058"
+    },
+    "warning": "The standard and noise-cancelling AirPods 4 use different cases. A3058 belongs to the standard set and A3059 to ANC.",
+    "steps": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the USB-C on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ],
+    "faq": [
+      {
+        "question": "Is A3054 enough to authenticate this listing?",
+        "answer": "No. A copied marking or screenshot is easy to reproduce. Ask for a live check and a return option before paying."
+      },
+      {
+        "question": "What should I compare with A3054?",
+        "answer": "Use the original family as a starting point: A3053, A3050. Check the charging arrangement separately: A3058. These are identification references, not a promise that two loose parts will pair."
+      },
+      {
+        "question": "Can I infer the side from this result?",
+        "answer": "No. Read the physical L or R marking on loose earbuds. Apple groups multiple identifiers together and this tool does not assign a side from list order."
+      }
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/109525"
+    ],
+    "a_number": "A3054",
+    "official_model_name": "AirPods 4",
+    "component_type": "Earbud family • side unconfirmed",
+    "release_year": 2024,
+    "port_type": "USB-C on original case",
+    "compatible_mate_a_numbers": [],
+    "family_numbers": [
+      "A3053",
+      "A3050",
+      "A3054"
+    ],
+    "compatible_case_a_numbers": [
+      "A3058"
+    ],
+    "incompatible_warning": "The standard and noise-cancelling AirPods 4 use different cases. A3058 belongs to the standard set and A3059 to ANC.",
+    "where_to_find_number": "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+    "authenticity_checks": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the USB-C on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ]
+  },
+  {
+    "path": "/airpods/a3063/",
+    "key": "a3063",
+    "cluster": "airpods",
+    "title": "A3063 • AirPods Pro 3",
+    "badge": "Model identified",
+    "summary": "A3063 identifies AirPods Pro 3. Earbud family • side unconfirmed.",
+    "spec": {
+      "Component": "Earbud family • side unconfirmed",
+      "Introduced": "2025",
+      "Connection": "USB-C on original case",
+      "Family numbers": "A3064, A3065",
+      "Case reference": "A3122"
+    },
+    "warning": "Check the exact generation before replacing a component. A matching enclosure shape alone cannot establish pairing.",
+    "steps": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the USB-C on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ],
+    "faq": [
+      {
+        "question": "Is A3063 enough to authenticate this listing?",
+        "answer": "No. A copied marking or screenshot is easy to reproduce. Ask for a live check and a return option before paying."
+      },
+      {
+        "question": "What should I compare with A3063?",
+        "answer": "Use the original family as a starting point: A3064, A3065. Check the charging arrangement separately: A3122. These are identification references, not a promise that two loose parts will pair."
+      },
+      {
+        "question": "Can I infer the side from this result?",
+        "answer": "No. Read the physical L or R marking on loose earbuds. Apple groups multiple identifiers together and this tool does not assign a side from list order."
+      }
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/109525"
+    ],
+    "a_number": "A3063",
+    "official_model_name": "AirPods Pro 3",
+    "component_type": "Earbud family • side unconfirmed",
+    "release_year": 2025,
+    "port_type": "USB-C on original case",
+    "compatible_mate_a_numbers": [],
+    "family_numbers": [
+      "A3063",
+      "A3064",
+      "A3065"
+    ],
+    "compatible_case_a_numbers": [
+      "A3122"
+    ],
+    "incompatible_warning": "Check the exact generation before replacing a component. A matching enclosure shape alone cannot establish pairing.",
+    "where_to_find_number": "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+    "authenticity_checks": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the USB-C on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ]
+  },
+  {
+    "path": "/airpods/a3064/",
+    "key": "a3064",
+    "cluster": "airpods",
+    "title": "A3064 • AirPods Pro 3",
+    "badge": "Model identified",
+    "summary": "A3064 identifies AirPods Pro 3. Earbud family • side unconfirmed.",
+    "spec": {
+      "Component": "Earbud family • side unconfirmed",
+      "Introduced": "2025",
+      "Connection": "USB-C on original case",
+      "Family numbers": "A3063, A3065",
+      "Case reference": "A3122"
+    },
+    "warning": "Check the exact generation before replacing a component. A matching enclosure shape alone cannot establish pairing.",
+    "steps": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the USB-C on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ],
+    "faq": [
+      {
+        "question": "Is A3064 enough to authenticate this listing?",
+        "answer": "No. A copied marking or screenshot is easy to reproduce. Ask for a live check and a return option before paying."
+      },
+      {
+        "question": "What should I compare with A3064?",
+        "answer": "Use the original family as a starting point: A3063, A3065. Check the charging arrangement separately: A3122. These are identification references, not a promise that two loose parts will pair."
+      },
+      {
+        "question": "Can I infer the side from this result?",
+        "answer": "No. Read the physical L or R marking on loose earbuds. Apple groups multiple identifiers together and this tool does not assign a side from list order."
+      }
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/109525"
+    ],
+    "a_number": "A3064",
+    "official_model_name": "AirPods Pro 3",
+    "component_type": "Earbud family • side unconfirmed",
+    "release_year": 2025,
+    "port_type": "USB-C on original case",
+    "compatible_mate_a_numbers": [],
+    "family_numbers": [
+      "A3063",
+      "A3064",
+      "A3065"
+    ],
+    "compatible_case_a_numbers": [
+      "A3122"
+    ],
+    "incompatible_warning": "Check the exact generation before replacing a component. A matching enclosure shape alone cannot establish pairing.",
+    "where_to_find_number": "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+    "authenticity_checks": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the USB-C on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ]
+  },
+  {
+    "path": "/airpods/a3065/",
+    "key": "a3065",
+    "cluster": "airpods",
+    "title": "A3065 • AirPods Pro 3",
+    "badge": "Model identified",
+    "summary": "A3065 identifies AirPods Pro 3. Earbud family • side unconfirmed.",
+    "spec": {
+      "Component": "Earbud family • side unconfirmed",
+      "Introduced": "2025",
+      "Connection": "USB-C on original case",
+      "Family numbers": "A3063, A3064",
+      "Case reference": "A3122"
+    },
+    "warning": "Check the exact generation before replacing a component. A matching enclosure shape alone cannot establish pairing.",
+    "steps": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the USB-C on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ],
+    "faq": [
+      {
+        "question": "Is A3065 enough to authenticate this listing?",
+        "answer": "No. A copied marking or screenshot is easy to reproduce. Ask for a live check and a return option before paying."
+      },
+      {
+        "question": "What should I compare with A3065?",
+        "answer": "Use the original family as a starting point: A3063, A3064. Check the charging arrangement separately: A3122. These are identification references, not a promise that two loose parts will pair."
+      },
+      {
+        "question": "Can I infer the side from this result?",
+        "answer": "No. Read the physical L or R marking on loose earbuds. Apple groups multiple identifiers together and this tool does not assign a side from list order."
+      }
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/109525"
+    ],
+    "a_number": "A3065",
+    "official_model_name": "AirPods Pro 3",
+    "component_type": "Earbud family • side unconfirmed",
+    "release_year": 2025,
+    "port_type": "USB-C on original case",
+    "compatible_mate_a_numbers": [],
+    "family_numbers": [
+      "A3063",
+      "A3064",
+      "A3065"
+    ],
+    "compatible_case_a_numbers": [
+      "A3122"
+    ],
+    "incompatible_warning": "Check the exact generation before replacing a component. A matching enclosure shape alone cannot establish pairing.",
+    "where_to_find_number": "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+    "authenticity_checks": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the USB-C on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ]
+  },
+  {
+    "path": "/airpods/a3047/",
+    "key": "a3047",
+    "cluster": "airpods",
+    "title": "A3047 • AirPods Pro 2 with MagSafe Charging Case (USB-C)",
+    "badge": "Model identified",
+    "summary": "A3047 identifies AirPods Pro 2 with MagSafe Charging Case (USB-C). Earbud family • side unconfirmed.",
+    "spec": {
+      "Component": "Earbud family • side unconfirmed",
+      "Introduced": "2023",
+      "Connection": "USB-C on original case",
+      "Family numbers": "A3048, A3049",
+      "Case reference": "A2968"
+    },
+    "warning": "Match the port edition before replacing a Pro 2 component. A2968 identifies the USB-C case and A2700 the Lightning case.",
+    "steps": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the USB-C on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ],
+    "faq": [
+      {
+        "question": "Is A3047 enough to authenticate this listing?",
+        "answer": "No. A copied marking or screenshot is easy to reproduce. Ask for a live check and a return option before paying."
+      },
+      {
+        "question": "What should I compare with A3047?",
+        "answer": "Use the original family as a starting point: A3048, A3049. Check the charging arrangement separately: A2968. These are identification references, not a promise that two loose parts will pair."
+      },
+      {
+        "question": "Can I infer the side from this result?",
+        "answer": "No. Read the physical L or R marking on loose earbuds. Apple groups multiple identifiers together and this tool does not assign a side from list order."
+      }
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/109525"
+    ],
+    "a_number": "A3047",
+    "official_model_name": "AirPods Pro 2 with MagSafe Charging Case (USB-C)",
+    "component_type": "Earbud family • side unconfirmed",
+    "release_year": 2023,
+    "port_type": "USB-C on original case",
+    "compatible_mate_a_numbers": [],
+    "family_numbers": [
+      "A3047",
+      "A3048",
+      "A3049"
+    ],
+    "compatible_case_a_numbers": [
+      "A2968"
+    ],
+    "incompatible_warning": "Match the port edition before replacing a Pro 2 component. A2968 identifies the USB-C case and A2700 the Lightning case.",
+    "where_to_find_number": "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+    "authenticity_checks": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the USB-C on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ]
+  },
+  {
+    "path": "/airpods/a3048/",
+    "key": "a3048",
+    "cluster": "airpods",
+    "title": "A3048 • AirPods Pro 2 with MagSafe Charging Case (USB-C)",
+    "badge": "Model identified",
+    "summary": "A3048 identifies AirPods Pro 2 with MagSafe Charging Case (USB-C). Earbud family • side unconfirmed.",
+    "spec": {
+      "Component": "Earbud family • side unconfirmed",
+      "Introduced": "2023",
+      "Connection": "USB-C on original case",
+      "Family numbers": "A3047, A3049",
+      "Case reference": "A2968"
+    },
+    "warning": "Match the port edition before replacing a Pro 2 component. A2968 identifies the USB-C case and A2700 the Lightning case.",
+    "steps": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the USB-C on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ],
+    "faq": [
+      {
+        "question": "Is A3048 enough to authenticate this listing?",
+        "answer": "No. A copied marking or screenshot is easy to reproduce. Ask for a live check and a return option before paying."
+      },
+      {
+        "question": "What should I compare with A3048?",
+        "answer": "Use the original family as a starting point: A3047, A3049. Check the charging arrangement separately: A2968. These are identification references, not a promise that two loose parts will pair."
+      },
+      {
+        "question": "Can I infer the side from this result?",
+        "answer": "No. Read the physical L or R marking on loose earbuds. Apple groups multiple identifiers together and this tool does not assign a side from list order."
+      }
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/109525"
+    ],
+    "a_number": "A3048",
+    "official_model_name": "AirPods Pro 2 with MagSafe Charging Case (USB-C)",
+    "component_type": "Earbud family • side unconfirmed",
+    "release_year": 2023,
+    "port_type": "USB-C on original case",
+    "compatible_mate_a_numbers": [],
+    "family_numbers": [
+      "A3047",
+      "A3048",
+      "A3049"
+    ],
+    "compatible_case_a_numbers": [
+      "A2968"
+    ],
+    "incompatible_warning": "Match the port edition before replacing a Pro 2 component. A2968 identifies the USB-C case and A2700 the Lightning case.",
+    "where_to_find_number": "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+    "authenticity_checks": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the USB-C on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ]
+  },
+  {
+    "path": "/airpods/a3049/",
+    "key": "a3049",
+    "cluster": "airpods",
+    "title": "A3049 • AirPods Pro 2 with MagSafe Charging Case (USB-C)",
+    "badge": "Model identified",
+    "summary": "A3049 identifies AirPods Pro 2 with MagSafe Charging Case (USB-C). Earbud family • side unconfirmed.",
+    "spec": {
+      "Component": "Earbud family • side unconfirmed",
+      "Introduced": "2023",
+      "Connection": "USB-C on original case",
+      "Family numbers": "A3047, A3048",
+      "Case reference": "A2968"
+    },
+    "warning": "Match the port edition before replacing a Pro 2 component. A2968 identifies the USB-C case and A2700 the Lightning case.",
+    "steps": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the USB-C on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ],
+    "faq": [
+      {
+        "question": "Is A3049 enough to authenticate this listing?",
+        "answer": "No. A copied marking or screenshot is easy to reproduce. Ask for a live check and a return option before paying."
+      },
+      {
+        "question": "What should I compare with A3049?",
+        "answer": "Use the original family as a starting point: A3047, A3048. Check the charging arrangement separately: A2968. These are identification references, not a promise that two loose parts will pair."
+      },
+      {
+        "question": "Can I infer the side from this result?",
+        "answer": "No. Read the physical L or R marking on loose earbuds. Apple groups multiple identifiers together and this tool does not assign a side from list order."
+      }
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/109525"
+    ],
+    "a_number": "A3049",
+    "official_model_name": "AirPods Pro 2 with MagSafe Charging Case (USB-C)",
+    "component_type": "Earbud family • side unconfirmed",
+    "release_year": 2023,
+    "port_type": "USB-C on original case",
+    "compatible_mate_a_numbers": [],
+    "family_numbers": [
+      "A3047",
+      "A3048",
+      "A3049"
+    ],
+    "compatible_case_a_numbers": [
+      "A2968"
+    ],
+    "incompatible_warning": "Match the port edition before replacing a Pro 2 component. A2968 identifies the USB-C case and A2700 the Lightning case.",
+    "where_to_find_number": "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+    "authenticity_checks": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the USB-C on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ]
+  },
+  {
+    "path": "/airpods/a2931/",
+    "key": "a2931",
+    "cluster": "airpods",
+    "title": "A2931 • AirPods Pro 2 with MagSafe Charging Case (Lightning)",
+    "badge": "Model identified",
+    "summary": "A2931 identifies AirPods Pro 2 with MagSafe Charging Case (Lightning). Earbud family • side unconfirmed.",
+    "spec": {
+      "Component": "Earbud family • side unconfirmed",
+      "Introduced": "2022",
+      "Connection": "Lightning on original case",
+      "Family numbers": "A2699, A2698",
+      "Case reference": "A2700"
+    },
+    "warning": "Match the port edition before replacing a Pro 2 component. A2968 identifies the USB-C case and A2700 the Lightning case.",
+    "steps": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the Lightning on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ],
+    "faq": [
+      {
+        "question": "Is A2931 enough to authenticate this listing?",
+        "answer": "No. A copied marking or screenshot is easy to reproduce. Ask for a live check and a return option before paying."
+      },
+      {
+        "question": "What should I compare with A2931?",
+        "answer": "Use the original family as a starting point: A2699, A2698. Check the charging arrangement separately: A2700. These are identification references, not a promise that two loose parts will pair."
+      },
+      {
+        "question": "Can I infer the side from this result?",
+        "answer": "No. Read the physical L or R marking on loose earbuds. Apple groups multiple identifiers together and this tool does not assign a side from list order."
+      }
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/109525"
+    ],
+    "a_number": "A2931",
+    "official_model_name": "AirPods Pro 2 with MagSafe Charging Case (Lightning)",
+    "component_type": "Earbud family • side unconfirmed",
+    "release_year": 2022,
+    "port_type": "Lightning on original case",
+    "compatible_mate_a_numbers": [],
+    "family_numbers": [
+      "A2931",
+      "A2699",
+      "A2698"
+    ],
+    "compatible_case_a_numbers": [
+      "A2700"
+    ],
+    "incompatible_warning": "Match the port edition before replacing a Pro 2 component. A2968 identifies the USB-C case and A2700 the Lightning case.",
+    "where_to_find_number": "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+    "authenticity_checks": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the Lightning on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ]
+  },
+  {
+    "path": "/airpods/a2699/",
+    "key": "a2699",
+    "cluster": "airpods",
+    "title": "A2699 • AirPods Pro 2 with MagSafe Charging Case (Lightning)",
+    "badge": "Model identified",
+    "summary": "A2699 identifies AirPods Pro 2 with MagSafe Charging Case (Lightning). Earbud family • side unconfirmed.",
+    "spec": {
+      "Component": "Earbud family • side unconfirmed",
+      "Introduced": "2022",
+      "Connection": "Lightning on original case",
+      "Family numbers": "A2931, A2698",
+      "Case reference": "A2700"
+    },
+    "warning": "Match the port edition before replacing a Pro 2 component. A2968 identifies the USB-C case and A2700 the Lightning case.",
+    "steps": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the Lightning on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ],
+    "faq": [
+      {
+        "question": "Is A2699 enough to authenticate this listing?",
+        "answer": "No. A copied marking or screenshot is easy to reproduce. Ask for a live check and a return option before paying."
+      },
+      {
+        "question": "What should I compare with A2699?",
+        "answer": "Use the original family as a starting point: A2931, A2698. Check the charging arrangement separately: A2700. These are identification references, not a promise that two loose parts will pair."
+      },
+      {
+        "question": "Can I infer the side from this result?",
+        "answer": "No. Read the physical L or R marking on loose earbuds. Apple groups multiple identifiers together and this tool does not assign a side from list order."
+      }
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/109525"
+    ],
+    "a_number": "A2699",
+    "official_model_name": "AirPods Pro 2 with MagSafe Charging Case (Lightning)",
+    "component_type": "Earbud family • side unconfirmed",
+    "release_year": 2022,
+    "port_type": "Lightning on original case",
+    "compatible_mate_a_numbers": [],
+    "family_numbers": [
+      "A2931",
+      "A2699",
+      "A2698"
+    ],
+    "compatible_case_a_numbers": [
+      "A2700"
+    ],
+    "incompatible_warning": "Match the port edition before replacing a Pro 2 component. A2968 identifies the USB-C case and A2700 the Lightning case.",
+    "where_to_find_number": "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+    "authenticity_checks": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the Lightning on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ]
+  },
+  {
+    "path": "/airpods/a2698/",
+    "key": "a2698",
+    "cluster": "airpods",
+    "title": "A2698 • AirPods Pro 2 with MagSafe Charging Case (Lightning)",
+    "badge": "Model identified",
+    "summary": "A2698 identifies AirPods Pro 2 with MagSafe Charging Case (Lightning). Earbud family • side unconfirmed.",
+    "spec": {
+      "Component": "Earbud family • side unconfirmed",
+      "Introduced": "2022",
+      "Connection": "Lightning on original case",
+      "Family numbers": "A2931, A2699",
+      "Case reference": "A2700"
+    },
+    "warning": "Match the port edition before replacing a Pro 2 component. A2968 identifies the USB-C case and A2700 the Lightning case.",
+    "steps": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the Lightning on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ],
+    "faq": [
+      {
+        "question": "Is A2698 enough to authenticate this listing?",
+        "answer": "No. A copied marking or screenshot is easy to reproduce. Ask for a live check and a return option before paying."
+      },
+      {
+        "question": "What should I compare with A2698?",
+        "answer": "Use the original family as a starting point: A2931, A2699. Check the charging arrangement separately: A2700. These are identification references, not a promise that two loose parts will pair."
+      },
+      {
+        "question": "Can I infer the side from this result?",
+        "answer": "No. Read the physical L or R marking on loose earbuds. Apple groups multiple identifiers together and this tool does not assign a side from list order."
+      }
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/109525"
+    ],
+    "a_number": "A2698",
+    "official_model_name": "AirPods Pro 2 with MagSafe Charging Case (Lightning)",
+    "component_type": "Earbud family • side unconfirmed",
+    "release_year": 2022,
+    "port_type": "Lightning on original case",
+    "compatible_mate_a_numbers": [],
+    "family_numbers": [
+      "A2931",
+      "A2699",
+      "A2698"
+    ],
+    "compatible_case_a_numbers": [
+      "A2700"
+    ],
+    "incompatible_warning": "Match the port edition before replacing a Pro 2 component. A2968 identifies the USB-C case and A2700 the Lightning case.",
+    "where_to_find_number": "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+    "authenticity_checks": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the Lightning on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ]
+  },
+  {
+    "path": "/airpods/a2565/",
+    "key": "a2565",
+    "cluster": "airpods",
+    "title": "A2565 • AirPods 3",
+    "badge": "Model identified",
+    "summary": "A2565 identifies AirPods 3. Earbud family • side unconfirmed.",
+    "spec": {
+      "Component": "Earbud family • side unconfirmed",
+      "Introduced": "2021",
+      "Connection": "Lightning on original case",
+      "Family numbers": "A2564",
+      "Case reference": "A2897, A2566"
+    },
+    "warning": "Check the exact generation before replacing a component. A matching enclosure shape alone cannot establish pairing.",
+    "steps": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the Lightning on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ],
+    "faq": [
+      {
+        "question": "Is A2565 enough to authenticate this listing?",
+        "answer": "No. A copied marking or screenshot is easy to reproduce. Ask for a live check and a return option before paying."
+      },
+      {
+        "question": "What should I compare with A2565?",
+        "answer": "Use the original family as a starting point: A2564. Check the charging arrangement separately: A2897, A2566. These are identification references, not a promise that two loose parts will pair."
+      },
+      {
+        "question": "Can I infer the side from this result?",
+        "answer": "No. Read the physical L or R marking on loose earbuds. Apple groups multiple identifiers together and this tool does not assign a side from list order."
+      }
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/109525"
+    ],
+    "a_number": "A2565",
+    "official_model_name": "AirPods 3",
+    "component_type": "Earbud family • side unconfirmed",
+    "release_year": 2021,
+    "port_type": "Lightning on original case",
+    "compatible_mate_a_numbers": [],
+    "family_numbers": [
+      "A2565",
+      "A2564"
+    ],
+    "compatible_case_a_numbers": [
+      "A2897",
+      "A2566"
+    ],
+    "incompatible_warning": "Check the exact generation before replacing a component. A matching enclosure shape alone cannot establish pairing.",
+    "where_to_find_number": "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+    "authenticity_checks": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the Lightning on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ]
+  },
+  {
+    "path": "/airpods/a2564/",
+    "key": "a2564",
+    "cluster": "airpods",
+    "title": "A2564 • AirPods 3",
+    "badge": "Model identified",
+    "summary": "A2564 identifies AirPods 3. Earbud family • side unconfirmed.",
+    "spec": {
+      "Component": "Earbud family • side unconfirmed",
+      "Introduced": "2021",
+      "Connection": "Lightning on original case",
+      "Family numbers": "A2565",
+      "Case reference": "A2897, A2566"
+    },
+    "warning": "Check the exact generation before replacing a component. A matching enclosure shape alone cannot establish pairing.",
+    "steps": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the Lightning on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ],
+    "faq": [
+      {
+        "question": "Is A2564 enough to authenticate this listing?",
+        "answer": "No. A copied marking or screenshot is easy to reproduce. Ask for a live check and a return option before paying."
+      },
+      {
+        "question": "What should I compare with A2564?",
+        "answer": "Use the original family as a starting point: A2565. Check the charging arrangement separately: A2897, A2566. These are identification references, not a promise that two loose parts will pair."
+      },
+      {
+        "question": "Can I infer the side from this result?",
+        "answer": "No. Read the physical L or R marking on loose earbuds. Apple groups multiple identifiers together and this tool does not assign a side from list order."
+      }
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/109525"
+    ],
+    "a_number": "A2564",
+    "official_model_name": "AirPods 3",
+    "component_type": "Earbud family • side unconfirmed",
+    "release_year": 2021,
+    "port_type": "Lightning on original case",
+    "compatible_mate_a_numbers": [],
+    "family_numbers": [
+      "A2565",
+      "A2564"
+    ],
+    "compatible_case_a_numbers": [
+      "A2897",
+      "A2566"
+    ],
+    "incompatible_warning": "Check the exact generation before replacing a component. A matching enclosure shape alone cannot establish pairing.",
+    "where_to_find_number": "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+    "authenticity_checks": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the Lightning on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ]
+  },
+  {
+    "path": "/airpods/a3454/",
+    "key": "a3454",
+    "cluster": "airpods",
+    "title": "A3454 • AirPods Max 2",
+    "badge": "Model identified",
+    "summary": "A3454 identifies AirPods Max 2. Headphones.",
+    "spec": {
+      "Component": "Headphones",
+      "Introduced": "2026",
+      "Connection": "USB-C",
+      "Family numbers": "Over-ear headphones",
+      "Case reference": "No earbud case"
+    },
+    "warning": "Check the connector directly. A similar headband does not establish the generation or charging cable.",
+    "steps": [
+      "Lift the left magnetic ear cushion and inspect the printing underneath.",
+      "Compare the USB-C connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ],
+    "faq": [
+      {
+        "question": "Is A3454 enough to authenticate this listing?",
+        "answer": "No. A copied marking or screenshot is easy to reproduce. Ask for a live check and a return option before paying."
+      },
+      {
+        "question": "What should I compare with A3454?",
+        "answer": "Use the original family as a starting point: Over-ear headphones. Check the charging arrangement separately: No earbud case. These are identification references, not a promise that two loose parts will pair."
+      },
+      {
+        "question": "Can I infer the side from this result?",
+        "answer": "No. Read the physical L or R marking on loose earbuds. Apple groups multiple identifiers together and this tool does not assign a side from list order."
+      }
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/109525"
+    ],
+    "a_number": "A3454",
+    "official_model_name": "AirPods Max 2",
+    "component_type": "Headphones",
+    "release_year": 2026,
+    "port_type": "USB-C",
+    "compatible_mate_a_numbers": [],
+    "family_numbers": [
+      "A3454"
+    ],
+    "compatible_case_a_numbers": [],
+    "incompatible_warning": "Check the connector directly. A similar headband does not establish the generation or charging cable.",
+    "where_to_find_number": "Lift the left magnetic ear cushion and inspect the printing underneath.",
+    "authenticity_checks": [
+      "Lift the left magnetic ear cushion and inspect the printing underneath.",
+      "Compare the USB-C connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ]
+  },
+  {
+    "path": "/airpods/a3184/",
+    "key": "a3184",
+    "cluster": "airpods",
+    "title": "A3184 • AirPods Max 1 (USB-C)",
+    "badge": "Model identified",
+    "summary": "A3184 identifies AirPods Max 1 (USB-C). Headphones.",
+    "spec": {
+      "Component": "Headphones",
+      "Introduced": "2024",
+      "Connection": "USB-C",
+      "Family numbers": "Over-ear headphones",
+      "Case reference": "No earbud case"
+    },
+    "warning": "Check the connector directly. A similar headband does not establish the generation or charging cable.",
+    "steps": [
+      "Lift the left magnetic ear cushion and inspect the printing underneath.",
+      "Compare the USB-C connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ],
+    "faq": [
+      {
+        "question": "Is A3184 enough to authenticate this listing?",
+        "answer": "No. A copied marking or screenshot is easy to reproduce. Ask for a live check and a return option before paying."
+      },
+      {
+        "question": "What should I compare with A3184?",
+        "answer": "Use the original family as a starting point: Over-ear headphones. Check the charging arrangement separately: No earbud case. These are identification references, not a promise that two loose parts will pair."
+      },
+      {
+        "question": "Can I infer the side from this result?",
+        "answer": "No. Read the physical L or R marking on loose earbuds. Apple groups multiple identifiers together and this tool does not assign a side from list order."
+      }
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/109525"
+    ],
+    "a_number": "A3184",
+    "official_model_name": "AirPods Max 1 (USB-C)",
+    "component_type": "Headphones",
+    "release_year": 2024,
+    "port_type": "USB-C",
+    "compatible_mate_a_numbers": [],
+    "family_numbers": [
+      "A3184"
+    ],
+    "compatible_case_a_numbers": [],
+    "incompatible_warning": "Check the connector directly. A similar headband does not establish the generation or charging cable.",
+    "where_to_find_number": "Lift the left magnetic ear cushion and inspect the printing underneath.",
+    "authenticity_checks": [
+      "Lift the left magnetic ear cushion and inspect the printing underneath.",
+      "Compare the USB-C connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ]
+  },
+  {
+    "path": "/airpods/a2096/",
+    "key": "a2096",
+    "cluster": "airpods",
+    "title": "A2096 • AirPods Max 1 (Lightning)",
+    "badge": "Model identified",
+    "summary": "A2096 identifies AirPods Max 1 (Lightning). Headphones.",
+    "spec": {
+      "Component": "Headphones",
+      "Introduced": "2020",
+      "Connection": "Lightning",
+      "Family numbers": "Over-ear headphones",
+      "Case reference": "No earbud case"
+    },
+    "warning": "Check the connector directly. A similar headband does not establish the generation or charging cable.",
+    "steps": [
+      "Lift the left magnetic ear cushion and inspect the printing underneath.",
+      "Compare the Lightning connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ],
+    "faq": [
+      {
+        "question": "Is A2096 enough to authenticate this listing?",
+        "answer": "No. A copied marking or screenshot is easy to reproduce. Ask for a live check and a return option before paying."
+      },
+      {
+        "question": "What should I compare with A2096?",
+        "answer": "Use the original family as a starting point: Over-ear headphones. Check the charging arrangement separately: No earbud case. These are identification references, not a promise that two loose parts will pair."
+      },
+      {
+        "question": "Can I infer the side from this result?",
+        "answer": "No. Read the physical L or R marking on loose earbuds. Apple groups multiple identifiers together and this tool does not assign a side from list order."
+      }
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/109525"
+    ],
+    "a_number": "A2096",
+    "official_model_name": "AirPods Max 1 (Lightning)",
+    "component_type": "Headphones",
+    "release_year": 2020,
+    "port_type": "Lightning",
+    "compatible_mate_a_numbers": [],
+    "family_numbers": [
+      "A2096"
+    ],
+    "compatible_case_a_numbers": [],
+    "incompatible_warning": "Check the connector directly. A similar headband does not establish the generation or charging cable.",
+    "where_to_find_number": "Lift the left magnetic ear cushion and inspect the printing underneath.",
+    "authenticity_checks": [
+      "Lift the left magnetic ear cushion and inspect the printing underneath.",
+      "Compare the Lightning connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ]
+  },
+  {
+    "path": "/airpods/a2084/",
+    "key": "a2084",
+    "cluster": "airpods",
+    "title": "A2084 • AirPods Pro 1",
+    "badge": "Model identified",
+    "summary": "A2084 identifies AirPods Pro 1. Earbud family • side unconfirmed.",
+    "spec": {
+      "Component": "Earbud family • side unconfirmed",
+      "Introduced": "2019",
+      "Connection": "Lightning on original case",
+      "Family numbers": "A2083",
+      "Case reference": "A2190"
+    },
+    "warning": "Check the exact generation before replacing a component. A matching enclosure shape alone cannot establish pairing.",
+    "steps": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the Lightning on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ],
+    "faq": [
+      {
+        "question": "Is A2084 enough to authenticate this listing?",
+        "answer": "No. A copied marking or screenshot is easy to reproduce. Ask for a live check and a return option before paying."
+      },
+      {
+        "question": "What should I compare with A2084?",
+        "answer": "Use the original family as a starting point: A2083. Check the charging arrangement separately: A2190. These are identification references, not a promise that two loose parts will pair."
+      },
+      {
+        "question": "Can I infer the side from this result?",
+        "answer": "No. Read the physical L or R marking on loose earbuds. Apple groups multiple identifiers together and this tool does not assign a side from list order."
+      }
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/109525"
+    ],
+    "a_number": "A2084",
+    "official_model_name": "AirPods Pro 1",
+    "component_type": "Earbud family • side unconfirmed",
+    "release_year": 2019,
+    "port_type": "Lightning on original case",
+    "compatible_mate_a_numbers": [],
+    "family_numbers": [
+      "A2084",
+      "A2083"
+    ],
+    "compatible_case_a_numbers": [
+      "A2190"
+    ],
+    "incompatible_warning": "Check the exact generation before replacing a component. A matching enclosure shape alone cannot establish pairing.",
+    "where_to_find_number": "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+    "authenticity_checks": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the Lightning on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ]
+  },
+  {
+    "path": "/airpods/a2083/",
+    "key": "a2083",
+    "cluster": "airpods",
+    "title": "A2083 • AirPods Pro 1",
+    "badge": "Model identified",
+    "summary": "A2083 identifies AirPods Pro 1. Earbud family • side unconfirmed.",
+    "spec": {
+      "Component": "Earbud family • side unconfirmed",
+      "Introduced": "2019",
+      "Connection": "Lightning on original case",
+      "Family numbers": "A2084",
+      "Case reference": "A2190"
+    },
+    "warning": "Check the exact generation before replacing a component. A matching enclosure shape alone cannot establish pairing.",
+    "steps": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the Lightning on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ],
+    "faq": [
+      {
+        "question": "Is A2083 enough to authenticate this listing?",
+        "answer": "No. A copied marking or screenshot is easy to reproduce. Ask for a live check and a return option before paying."
+      },
+      {
+        "question": "What should I compare with A2083?",
+        "answer": "Use the original family as a starting point: A2084. Check the charging arrangement separately: A2190. These are identification references, not a promise that two loose parts will pair."
+      },
+      {
+        "question": "Can I infer the side from this result?",
+        "answer": "No. Read the physical L or R marking on loose earbuds. Apple groups multiple identifiers together and this tool does not assign a side from list order."
+      }
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/109525"
+    ],
+    "a_number": "A2083",
+    "official_model_name": "AirPods Pro 1",
+    "component_type": "Earbud family • side unconfirmed",
+    "release_year": 2019,
+    "port_type": "Lightning on original case",
+    "compatible_mate_a_numbers": [],
+    "family_numbers": [
+      "A2084",
+      "A2083"
+    ],
+    "compatible_case_a_numbers": [
+      "A2190"
+    ],
+    "incompatible_warning": "Check the exact generation before replacing a component. A matching enclosure shape alone cannot establish pairing.",
+    "where_to_find_number": "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+    "authenticity_checks": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the Lightning on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ]
+  },
+  {
+    "path": "/airpods/a2032/",
+    "key": "a2032",
+    "cluster": "airpods",
+    "title": "A2032 • AirPods 2",
+    "badge": "Model identified",
+    "summary": "A2032 identifies AirPods 2. Earbud family • side unconfirmed.",
+    "spec": {
+      "Component": "Earbud family • side unconfirmed",
+      "Introduced": "2019",
+      "Connection": "Lightning on original case",
+      "Family numbers": "A2031",
+      "Case reference": "A1938, A1602"
+    },
+    "warning": "Check the exact generation before replacing a component. A matching enclosure shape alone cannot establish pairing.",
+    "steps": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the Lightning on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ],
+    "faq": [
+      {
+        "question": "Is A2032 enough to authenticate this listing?",
+        "answer": "No. A copied marking or screenshot is easy to reproduce. Ask for a live check and a return option before paying."
+      },
+      {
+        "question": "What should I compare with A2032?",
+        "answer": "Use the original family as a starting point: A2031. Check the charging arrangement separately: A1938, A1602. These are identification references, not a promise that two loose parts will pair."
+      },
+      {
+        "question": "Can I infer the side from this result?",
+        "answer": "No. Read the physical L or R marking on loose earbuds. Apple groups multiple identifiers together and this tool does not assign a side from list order."
+      }
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/109525"
+    ],
+    "a_number": "A2032",
+    "official_model_name": "AirPods 2",
+    "component_type": "Earbud family • side unconfirmed",
+    "release_year": 2019,
+    "port_type": "Lightning on original case",
+    "compatible_mate_a_numbers": [],
+    "family_numbers": [
+      "A2032",
+      "A2031"
+    ],
+    "compatible_case_a_numbers": [
+      "A1938",
+      "A1602"
+    ],
+    "incompatible_warning": "Check the exact generation before replacing a component. A matching enclosure shape alone cannot establish pairing.",
+    "where_to_find_number": "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+    "authenticity_checks": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the Lightning on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ]
+  },
+  {
+    "path": "/airpods/a2031/",
+    "key": "a2031",
+    "cluster": "airpods",
+    "title": "A2031 • AirPods 2",
+    "badge": "Model identified",
+    "summary": "A2031 identifies AirPods 2. Earbud family • side unconfirmed.",
+    "spec": {
+      "Component": "Earbud family • side unconfirmed",
+      "Introduced": "2019",
+      "Connection": "Lightning on original case",
+      "Family numbers": "A2032",
+      "Case reference": "A1938, A1602"
+    },
+    "warning": "Check the exact generation before replacing a component. A matching enclosure shape alone cannot establish pairing.",
+    "steps": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the Lightning on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ],
+    "faq": [
+      {
+        "question": "Is A2031 enough to authenticate this listing?",
+        "answer": "No. A copied marking or screenshot is easy to reproduce. Ask for a live check and a return option before paying."
+      },
+      {
+        "question": "What should I compare with A2031?",
+        "answer": "Use the original family as a starting point: A2032. Check the charging arrangement separately: A1938, A1602. These are identification references, not a promise that two loose parts will pair."
+      },
+      {
+        "question": "Can I infer the side from this result?",
+        "answer": "No. Read the physical L or R marking on loose earbuds. Apple groups multiple identifiers together and this tool does not assign a side from list order."
+      }
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/109525"
+    ],
+    "a_number": "A2031",
+    "official_model_name": "AirPods 2",
+    "component_type": "Earbud family • side unconfirmed",
+    "release_year": 2019,
+    "port_type": "Lightning on original case",
+    "compatible_mate_a_numbers": [],
+    "family_numbers": [
+      "A2032",
+      "A2031"
+    ],
+    "compatible_case_a_numbers": [
+      "A1938",
+      "A1602"
+    ],
+    "incompatible_warning": "Check the exact generation before replacing a component. A matching enclosure shape alone cannot establish pairing.",
+    "where_to_find_number": "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+    "authenticity_checks": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the Lightning on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ]
+  },
+  {
+    "path": "/airpods/a1523/",
+    "key": "a1523",
+    "cluster": "airpods",
+    "title": "A1523 • AirPods 1",
+    "badge": "Model identified",
+    "summary": "A1523 identifies AirPods 1. Earbud family • side unconfirmed.",
+    "spec": {
+      "Component": "Earbud family • side unconfirmed",
+      "Introduced": "2016",
+      "Connection": "Lightning on original case",
+      "Family numbers": "A1722",
+      "Case reference": "A1938, A1602"
+    },
+    "warning": "Check the exact generation before replacing a component. A matching enclosure shape alone cannot establish pairing.",
+    "steps": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the Lightning on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ],
+    "faq": [
+      {
+        "question": "Is A1523 enough to authenticate this listing?",
+        "answer": "No. A copied marking or screenshot is easy to reproduce. Ask for a live check and a return option before paying."
+      },
+      {
+        "question": "What should I compare with A1523?",
+        "answer": "Use the original family as a starting point: A1722. Check the charging arrangement separately: A1938, A1602. These are identification references, not a promise that two loose parts will pair."
+      },
+      {
+        "question": "Can I infer the side from this result?",
+        "answer": "No. Read the physical L or R marking on loose earbuds. Apple groups multiple identifiers together and this tool does not assign a side from list order."
+      }
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/109525"
+    ],
+    "a_number": "A1523",
+    "official_model_name": "AirPods 1",
+    "component_type": "Earbud family • side unconfirmed",
+    "release_year": 2016,
+    "port_type": "Lightning on original case",
+    "compatible_mate_a_numbers": [],
+    "family_numbers": [
+      "A1523",
+      "A1722"
+    ],
+    "compatible_case_a_numbers": [
+      "A1938",
+      "A1602"
+    ],
+    "incompatible_warning": "Check the exact generation before replacing a component. A matching enclosure shape alone cannot establish pairing.",
+    "where_to_find_number": "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+    "authenticity_checks": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the Lightning on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ]
+  },
+  {
+    "path": "/airpods/a1722/",
+    "key": "a1722",
+    "cluster": "airpods",
+    "title": "A1722 • AirPods 1",
+    "badge": "Model identified",
+    "summary": "A1722 identifies AirPods 1. Earbud family • side unconfirmed.",
+    "spec": {
+      "Component": "Earbud family • side unconfirmed",
+      "Introduced": "2016",
+      "Connection": "Lightning on original case",
+      "Family numbers": "A1523",
+      "Case reference": "A1938, A1602"
+    },
+    "warning": "Check the exact generation before replacing a component. A matching enclosure shape alone cannot establish pairing.",
+    "steps": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the Lightning on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ],
+    "faq": [
+      {
+        "question": "Is A1722 enough to authenticate this listing?",
+        "answer": "No. A copied marking or screenshot is easy to reproduce. Ask for a live check and a return option before paying."
+      },
+      {
+        "question": "What should I compare with A1722?",
+        "answer": "Use the original family as a starting point: A1523. Check the charging arrangement separately: A1938, A1602. These are identification references, not a promise that two loose parts will pair."
+      },
+      {
+        "question": "Can I infer the side from this result?",
+        "answer": "No. Read the physical L or R marking on loose earbuds. Apple groups multiple identifiers together and this tool does not assign a side from list order."
+      }
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/109525"
+    ],
+    "a_number": "A1722",
+    "official_model_name": "AirPods 1",
+    "component_type": "Earbud family • side unconfirmed",
+    "release_year": 2016,
+    "port_type": "Lightning on original case",
+    "compatible_mate_a_numbers": [],
+    "family_numbers": [
+      "A1523",
+      "A1722"
+    ],
+    "compatible_case_a_numbers": [
+      "A1938",
+      "A1602"
+    ],
+    "incompatible_warning": "Check the exact generation before replacing a component. A matching enclosure shape alone cannot establish pairing.",
+    "where_to_find_number": "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+    "authenticity_checks": [
+      "Read the underside of each earbud separately. Compare it with the model in Bluetooth settings on the paired iPhone.",
+      "Compare the Lightning on original case connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ]
+  },
+  {
+    "path": "/airpods/a3530/",
+    "key": "a3530",
+    "cluster": "airpods",
+    "title": "A3530 • Charging Case for AirPods 5",
+    "badge": "Model identified",
+    "summary": "A3530 identifies Charging Case for AirPods 5. Charging Case.",
+    "spec": {
+      "Component": "Charging Case",
+      "Introduced": "2026",
+      "Connection": "USB-C",
+      "Family numbers": "A3531, A3532, A3533",
+      "Case reference": "A3530"
+    },
+    "warning": "Separate the two AirPods 5 editions. A3530 and A3529 are for different sets.",
+    "steps": [
+      "Look under the lid in good light and read the small model marking, separate from the serial.",
+      "Compare the USB-C connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ],
+    "faq": [
+      {
+        "question": "Is A3530 enough to authenticate this listing?",
+        "answer": "No. A copied marking or screenshot is easy to reproduce. Ask for a live check and a return option before paying."
+      },
+      {
+        "question": "What should I compare with A3530?",
+        "answer": "Use the original family as a starting point: A3531, A3532, A3533. Check the charging arrangement separately: A3530. These are identification references, not a promise that two loose parts will pair."
+      },
+      {
+        "question": "Can I infer the side from this result?",
+        "answer": "No. Read the physical L or R marking on loose earbuds. Apple groups multiple identifiers together and this tool does not assign a side from list order."
+      }
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/109525"
+    ],
+    "a_number": "A3530",
+    "official_model_name": "Charging Case for AirPods 5",
+    "component_type": "Charging Case",
+    "release_year": 2026,
+    "port_type": "USB-C",
+    "compatible_mate_a_numbers": [],
+    "family_numbers": [
+      "A3531",
+      "A3532",
+      "A3533"
+    ],
+    "compatible_case_a_numbers": [],
+    "incompatible_warning": "Separate the two AirPods 5 editions. A3530 and A3529 are for different sets.",
+    "where_to_find_number": "Look under the lid in good light and read the small model marking, separate from the serial.",
+    "authenticity_checks": [
+      "Look under the lid in good light and read the small model marking, separate from the serial.",
+      "Compare the USB-C connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ]
+  },
+  {
+    "path": "/airpods/a3529/",
+    "key": "a3529",
+    "cluster": "airpods",
+    "title": "A3529 • Wireless Charging Case for AirPods 5",
+    "badge": "Model identified",
+    "summary": "A3529 identifies Wireless Charging Case for AirPods 5. Charging Case.",
+    "spec": {
+      "Component": "Charging Case",
+      "Introduced": "2026",
+      "Connection": "USB-C",
+      "Family numbers": "A3439, A3440, A3441",
+      "Case reference": "A3529"
+    },
+    "warning": "Separate the two AirPods 5 editions. A3530 and A3529 are for different sets.",
+    "steps": [
+      "Look under the lid in good light and read the small model marking, separate from the serial.",
+      "Compare the USB-C connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ],
+    "faq": [
+      {
+        "question": "Is A3529 enough to authenticate this listing?",
+        "answer": "No. A copied marking or screenshot is easy to reproduce. Ask for a live check and a return option before paying."
+      },
+      {
+        "question": "What should I compare with A3529?",
+        "answer": "Use the original family as a starting point: A3439, A3440, A3441. Check the charging arrangement separately: A3529. These are identification references, not a promise that two loose parts will pair."
+      },
+      {
+        "question": "Can I infer the side from this result?",
+        "answer": "No. Read the physical L or R marking on loose earbuds. Apple groups multiple identifiers together and this tool does not assign a side from list order."
+      }
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/109525"
+    ],
+    "a_number": "A3529",
+    "official_model_name": "Wireless Charging Case for AirPods 5",
+    "component_type": "Charging Case",
+    "release_year": 2026,
+    "port_type": "USB-C",
+    "compatible_mate_a_numbers": [],
+    "family_numbers": [
+      "A3439",
+      "A3440",
+      "A3441"
+    ],
+    "compatible_case_a_numbers": [],
+    "incompatible_warning": "Separate the two AirPods 5 editions. A3530 and A3529 are for different sets.",
+    "where_to_find_number": "Look under the lid in good light and read the small model marking, separate from the serial.",
+    "authenticity_checks": [
+      "Look under the lid in good light and read the small model marking, separate from the serial.",
+      "Compare the USB-C connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ]
+  },
+  {
+    "path": "/airpods/a3059/",
+    "key": "a3059",
+    "cluster": "airpods",
+    "title": "A3059 • Wireless Charging Case for AirPods 4 (ANC)",
+    "badge": "Model identified",
+    "summary": "A3059 identifies Wireless Charging Case for AirPods 4 (ANC). Charging Case.",
+    "spec": {
+      "Component": "Charging Case",
+      "Introduced": "2024",
+      "Connection": "USB-C",
+      "Family numbers": "A3056, A3055, A3057",
+      "Case reference": "A3059"
+    },
+    "warning": "The standard and noise-cancelling AirPods 4 use different cases. A3058 belongs to the standard set and A3059 to ANC.",
+    "steps": [
+      "Look under the lid in good light and read the small model marking, separate from the serial.",
+      "Compare the USB-C connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ],
+    "faq": [
+      {
+        "question": "Is A3059 enough to authenticate this listing?",
+        "answer": "No. A copied marking or screenshot is easy to reproduce. Ask for a live check and a return option before paying."
+      },
+      {
+        "question": "What should I compare with A3059?",
+        "answer": "Use the original family as a starting point: A3056, A3055, A3057. Check the charging arrangement separately: A3059. These are identification references, not a promise that two loose parts will pair."
+      },
+      {
+        "question": "Can I infer the side from this result?",
+        "answer": "No. Read the physical L or R marking on loose earbuds. Apple groups multiple identifiers together and this tool does not assign a side from list order."
+      }
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/109525"
+    ],
+    "a_number": "A3059",
+    "official_model_name": "Wireless Charging Case for AirPods 4 (ANC)",
+    "component_type": "Charging Case",
+    "release_year": 2024,
+    "port_type": "USB-C",
+    "compatible_mate_a_numbers": [],
+    "family_numbers": [
+      "A3056",
+      "A3055",
+      "A3057"
+    ],
+    "compatible_case_a_numbers": [],
+    "incompatible_warning": "The standard and noise-cancelling AirPods 4 use different cases. A3058 belongs to the standard set and A3059 to ANC.",
+    "where_to_find_number": "Look under the lid in good light and read the small model marking, separate from the serial.",
+    "authenticity_checks": [
+      "Look under the lid in good light and read the small model marking, separate from the serial.",
+      "Compare the USB-C connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ]
+  },
+  {
+    "path": "/airpods/a3058/",
+    "key": "a3058",
+    "cluster": "airpods",
+    "title": "A3058 • Charging Case for AirPods 4",
+    "badge": "Model identified",
+    "summary": "A3058 identifies Charging Case for AirPods 4. Charging Case.",
+    "spec": {
+      "Component": "Charging Case",
+      "Introduced": "2024",
+      "Connection": "USB-C",
+      "Family numbers": "A3053, A3050, A3054",
+      "Case reference": "A3058"
+    },
+    "warning": "The standard and noise-cancelling AirPods 4 use different cases. A3058 belongs to the standard set and A3059 to ANC.",
+    "steps": [
+      "Look under the lid in good light and read the small model marking, separate from the serial.",
+      "Compare the USB-C connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ],
+    "faq": [
+      {
+        "question": "Is A3058 enough to authenticate this listing?",
+        "answer": "No. A copied marking or screenshot is easy to reproduce. Ask for a live check and a return option before paying."
+      },
+      {
+        "question": "What should I compare with A3058?",
+        "answer": "Use the original family as a starting point: A3053, A3050, A3054. Check the charging arrangement separately: A3058. These are identification references, not a promise that two loose parts will pair."
+      },
+      {
+        "question": "Can I infer the side from this result?",
+        "answer": "No. Read the physical L or R marking on loose earbuds. Apple groups multiple identifiers together and this tool does not assign a side from list order."
+      }
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/109525"
+    ],
+    "a_number": "A3058",
+    "official_model_name": "Charging Case for AirPods 4",
+    "component_type": "Charging Case",
+    "release_year": 2024,
+    "port_type": "USB-C",
+    "compatible_mate_a_numbers": [],
+    "family_numbers": [
+      "A3053",
+      "A3050",
+      "A3054"
+    ],
+    "compatible_case_a_numbers": [],
+    "incompatible_warning": "The standard and noise-cancelling AirPods 4 use different cases. A3058 belongs to the standard set and A3059 to ANC.",
+    "where_to_find_number": "Look under the lid in good light and read the small model marking, separate from the serial.",
+    "authenticity_checks": [
+      "Look under the lid in good light and read the small model marking, separate from the serial.",
+      "Compare the USB-C connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ]
+  },
+  {
+    "path": "/airpods/a3122/",
+    "key": "a3122",
+    "cluster": "airpods",
+    "title": "A3122 • MagSafe Charging Case for AirPods Pro 3",
+    "badge": "Model identified",
+    "summary": "A3122 identifies MagSafe Charging Case for AirPods Pro 3. Charging Case.",
+    "spec": {
+      "Component": "Charging Case",
+      "Introduced": "2025",
+      "Connection": "USB-C",
+      "Family numbers": "A3063, A3064, A3065",
+      "Case reference": "A3122"
+    },
+    "warning": "Check the exact generation before replacing a component. A matching enclosure shape alone cannot establish pairing.",
+    "steps": [
+      "Look under the lid in good light and read the small model marking, separate from the serial.",
+      "Compare the USB-C connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ],
+    "faq": [
+      {
+        "question": "Is A3122 enough to authenticate this listing?",
+        "answer": "No. A copied marking or screenshot is easy to reproduce. Ask for a live check and a return option before paying."
+      },
+      {
+        "question": "What should I compare with A3122?",
+        "answer": "Use the original family as a starting point: A3063, A3064, A3065. Check the charging arrangement separately: A3122. These are identification references, not a promise that two loose parts will pair."
+      },
+      {
+        "question": "Can I infer the side from this result?",
+        "answer": "No. Read the physical L or R marking on loose earbuds. Apple groups multiple identifiers together and this tool does not assign a side from list order."
+      }
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/109525"
+    ],
+    "a_number": "A3122",
+    "official_model_name": "MagSafe Charging Case for AirPods Pro 3",
+    "component_type": "Charging Case",
+    "release_year": 2025,
+    "port_type": "USB-C",
+    "compatible_mate_a_numbers": [],
+    "family_numbers": [
+      "A3063",
+      "A3064",
+      "A3065"
+    ],
+    "compatible_case_a_numbers": [],
+    "incompatible_warning": "Check the exact generation before replacing a component. A matching enclosure shape alone cannot establish pairing.",
+    "where_to_find_number": "Look under the lid in good light and read the small model marking, separate from the serial.",
+    "authenticity_checks": [
+      "Look under the lid in good light and read the small model marking, separate from the serial.",
+      "Compare the USB-C connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ]
+  },
+  {
+    "path": "/airpods/a2968/",
+    "key": "a2968",
+    "cluster": "airpods",
+    "title": "A2968 • MagSafe Charging Case (USB-C) for AirPods Pro 2",
+    "badge": "Model identified",
+    "summary": "A2968 identifies MagSafe Charging Case (USB-C) for AirPods Pro 2. Charging Case.",
+    "spec": {
+      "Component": "Charging Case",
+      "Introduced": "2023",
+      "Connection": "USB-C",
+      "Family numbers": "A3047, A3048, A3049",
+      "Case reference": "A2968"
+    },
+    "warning": "Match the port edition before replacing a Pro 2 component. A2968 identifies the USB-C case and A2700 the Lightning case.",
+    "steps": [
+      "Look under the lid in good light and read the small model marking, separate from the serial.",
+      "Compare the USB-C connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ],
+    "faq": [
+      {
+        "question": "Is A2968 enough to authenticate this listing?",
+        "answer": "No. A copied marking or screenshot is easy to reproduce. Ask for a live check and a return option before paying."
+      },
+      {
+        "question": "What should I compare with A2968?",
+        "answer": "Use the original family as a starting point: A3047, A3048, A3049. Check the charging arrangement separately: A2968. These are identification references, not a promise that two loose parts will pair."
+      },
+      {
+        "question": "Can I infer the side from this result?",
+        "answer": "No. Read the physical L or R marking on loose earbuds. Apple groups multiple identifiers together and this tool does not assign a side from list order."
+      }
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/109525"
+    ],
+    "a_number": "A2968",
+    "official_model_name": "MagSafe Charging Case (USB-C) for AirPods Pro 2",
+    "component_type": "Charging Case",
+    "release_year": 2023,
+    "port_type": "USB-C",
+    "compatible_mate_a_numbers": [],
+    "family_numbers": [
+      "A3047",
+      "A3048",
+      "A3049"
+    ],
+    "compatible_case_a_numbers": [],
+    "incompatible_warning": "Match the port edition before replacing a Pro 2 component. A2968 identifies the USB-C case and A2700 the Lightning case.",
+    "where_to_find_number": "Look under the lid in good light and read the small model marking, separate from the serial.",
+    "authenticity_checks": [
+      "Look under the lid in good light and read the small model marking, separate from the serial.",
+      "Compare the USB-C connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ]
+  },
+  {
+    "path": "/airpods/a2700/",
+    "key": "a2700",
+    "cluster": "airpods",
+    "title": "A2700 • MagSafe Charging Case (Lightning) for AirPods Pro 2",
+    "badge": "Model identified",
+    "summary": "A2700 identifies MagSafe Charging Case (Lightning) for AirPods Pro 2. Charging Case.",
+    "spec": {
+      "Component": "Charging Case",
+      "Introduced": "2022",
+      "Connection": "Lightning",
+      "Family numbers": "A2931, A2699, A2698",
+      "Case reference": "A2700"
+    },
+    "warning": "Match the port edition before replacing a Pro 2 component. A2968 identifies the USB-C case and A2700 the Lightning case.",
+    "steps": [
+      "Look under the lid in good light and read the small model marking, separate from the serial.",
+      "Compare the Lightning connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ],
+    "faq": [
+      {
+        "question": "Is A2700 enough to authenticate this listing?",
+        "answer": "No. A copied marking or screenshot is easy to reproduce. Ask for a live check and a return option before paying."
+      },
+      {
+        "question": "What should I compare with A2700?",
+        "answer": "Use the original family as a starting point: A2931, A2699, A2698. Check the charging arrangement separately: A2700. These are identification references, not a promise that two loose parts will pair."
+      },
+      {
+        "question": "Can I infer the side from this result?",
+        "answer": "No. Read the physical L or R marking on loose earbuds. Apple groups multiple identifiers together and this tool does not assign a side from list order."
+      }
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/109525"
+    ],
+    "a_number": "A2700",
+    "official_model_name": "MagSafe Charging Case (Lightning) for AirPods Pro 2",
+    "component_type": "Charging Case",
+    "release_year": 2022,
+    "port_type": "Lightning",
+    "compatible_mate_a_numbers": [],
+    "family_numbers": [
+      "A2931",
+      "A2699",
+      "A2698"
+    ],
+    "compatible_case_a_numbers": [],
+    "incompatible_warning": "Match the port edition before replacing a Pro 2 component. A2968 identifies the USB-C case and A2700 the Lightning case.",
+    "where_to_find_number": "Look under the lid in good light and read the small model marking, separate from the serial.",
+    "authenticity_checks": [
+      "Look under the lid in good light and read the small model marking, separate from the serial.",
+      "Compare the Lightning connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ]
+  },
+  {
+    "path": "/airpods/a2897/",
+    "key": "a2897",
+    "cluster": "airpods",
+    "title": "A2897 • Lightning Charging Case for AirPods 3",
+    "badge": "Model identified",
+    "summary": "A2897 identifies Lightning Charging Case for AirPods 3. Charging Case.",
+    "spec": {
+      "Component": "Charging Case",
+      "Introduced": "2022",
+      "Connection": "Lightning",
+      "Family numbers": "A2565, A2564",
+      "Case reference": "A2897"
+    },
+    "warning": "Check the exact generation before replacing a component. A matching enclosure shape alone cannot establish pairing.",
+    "steps": [
+      "Look under the lid in good light and read the small model marking, separate from the serial.",
+      "Compare the Lightning connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ],
+    "faq": [
+      {
+        "question": "Is A2897 enough to authenticate this listing?",
+        "answer": "No. A copied marking or screenshot is easy to reproduce. Ask for a live check and a return option before paying."
+      },
+      {
+        "question": "What should I compare with A2897?",
+        "answer": "Use the original family as a starting point: A2565, A2564. Check the charging arrangement separately: A2897. These are identification references, not a promise that two loose parts will pair."
+      },
+      {
+        "question": "Can I infer the side from this result?",
+        "answer": "No. Read the physical L or R marking on loose earbuds. Apple groups multiple identifiers together and this tool does not assign a side from list order."
+      }
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/109525"
+    ],
+    "a_number": "A2897",
+    "official_model_name": "Lightning Charging Case for AirPods 3",
+    "component_type": "Charging Case",
+    "release_year": 2022,
+    "port_type": "Lightning",
+    "compatible_mate_a_numbers": [],
+    "family_numbers": [
+      "A2565",
+      "A2564"
+    ],
+    "compatible_case_a_numbers": [],
+    "incompatible_warning": "Check the exact generation before replacing a component. A matching enclosure shape alone cannot establish pairing.",
+    "where_to_find_number": "Look under the lid in good light and read the small model marking, separate from the serial.",
+    "authenticity_checks": [
+      "Look under the lid in good light and read the small model marking, separate from the serial.",
+      "Compare the Lightning connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ]
+  },
+  {
+    "path": "/airpods/a2566/",
+    "key": "a2566",
+    "cluster": "airpods",
+    "title": "A2566 • MagSafe Charging Case for AirPods 3",
+    "badge": "Model identified",
+    "summary": "A2566 identifies MagSafe Charging Case for AirPods 3. Charging Case.",
+    "spec": {
+      "Component": "Charging Case",
+      "Introduced": "2021",
+      "Connection": "Lightning",
+      "Family numbers": "A2565, A2564",
+      "Case reference": "A2566"
+    },
+    "warning": "Check the exact generation before replacing a component. A matching enclosure shape alone cannot establish pairing.",
+    "steps": [
+      "Look under the lid in good light and read the small model marking, separate from the serial.",
+      "Compare the Lightning connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ],
+    "faq": [
+      {
+        "question": "Is A2566 enough to authenticate this listing?",
+        "answer": "No. A copied marking or screenshot is easy to reproduce. Ask for a live check and a return option before paying."
+      },
+      {
+        "question": "What should I compare with A2566?",
+        "answer": "Use the original family as a starting point: A2565, A2564. Check the charging arrangement separately: A2566. These are identification references, not a promise that two loose parts will pair."
+      },
+      {
+        "question": "Can I infer the side from this result?",
+        "answer": "No. Read the physical L or R marking on loose earbuds. Apple groups multiple identifiers together and this tool does not assign a side from list order."
+      }
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/109525"
+    ],
+    "a_number": "A2566",
+    "official_model_name": "MagSafe Charging Case for AirPods 3",
+    "component_type": "Charging Case",
+    "release_year": 2021,
+    "port_type": "Lightning",
+    "compatible_mate_a_numbers": [],
+    "family_numbers": [
+      "A2565",
+      "A2564"
+    ],
+    "compatible_case_a_numbers": [],
+    "incompatible_warning": "Check the exact generation before replacing a component. A matching enclosure shape alone cannot establish pairing.",
+    "where_to_find_number": "Look under the lid in good light and read the small model marking, separate from the serial.",
+    "authenticity_checks": [
+      "Look under the lid in good light and read the small model marking, separate from the serial.",
+      "Compare the Lightning connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ]
+  },
+  {
+    "path": "/airpods/a2190/",
+    "key": "a2190",
+    "cluster": "airpods",
+    "title": "A2190 • AirPods Pro 1 case (2019 or 2021 MagSafe)",
+    "badge": "Model identified",
+    "summary": "A2190 identifies AirPods Pro 1 case (2019 or 2021 MagSafe). Charging Case.",
+    "spec": {
+      "Component": "Charging Case",
+      "Introduced": "2019 / 2021",
+      "Connection": "Lightning",
+      "Family numbers": "A2084, A2083",
+      "Case reference": "A2190"
+    },
+    "warning": "Check the exact generation before replacing a component. A matching enclosure shape alone cannot establish pairing.",
+    "steps": [
+      "Look under the lid in good light and read the small model marking, separate from the serial.",
+      "Compare the Lightning connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ],
+    "faq": [
+      {
+        "question": "Is A2190 enough to authenticate this listing?",
+        "answer": "No. A copied marking or screenshot is easy to reproduce. Ask for a live check and a return option before paying."
+      },
+      {
+        "question": "What should I compare with A2190?",
+        "answer": "Use the original family as a starting point: A2084, A2083. Check the charging arrangement separately: A2190. These are identification references, not a promise that two loose parts will pair."
+      },
+      {
+        "question": "Can I infer the side from this result?",
+        "answer": "No. Read the physical L or R marking on loose earbuds. Apple groups multiple identifiers together and this tool does not assign a side from list order."
+      }
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/109525"
+    ],
+    "a_number": "A2190",
+    "official_model_name": "AirPods Pro 1 case (2019 or 2021 MagSafe)",
+    "component_type": "Charging Case",
+    "release_year": [
+      2019,
+      2021
+    ],
+    "port_type": "Lightning",
+    "compatible_mate_a_numbers": [],
+    "family_numbers": [
+      "A2084",
+      "A2083"
+    ],
+    "compatible_case_a_numbers": [],
+    "incompatible_warning": "Check the exact generation before replacing a component. A matching enclosure shape alone cannot establish pairing.",
+    "where_to_find_number": "Look under the lid in good light and read the small model marking, separate from the serial.",
+    "authenticity_checks": [
+      "Look under the lid in good light and read the small model marking, separate from the serial.",
+      "Compare the Lightning connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ]
+  },
+  {
+    "path": "/airpods/a1938/",
+    "key": "a1938",
+    "cluster": "airpods",
+    "title": "A1938 • Wireless Charging Case",
+    "badge": "Model identified",
+    "summary": "A1938 identifies Wireless Charging Case. Charging Case.",
+    "spec": {
+      "Component": "Charging Case",
+      "Introduced": "2019",
+      "Connection": "Lightning",
+      "Family numbers": "A2032, A2031, A1523, A1722",
+      "Case reference": "A1938"
+    },
+    "warning": "Check the exact generation before replacing a component. A matching enclosure shape alone cannot establish pairing.",
+    "steps": [
+      "Look under the lid in good light and read the small model marking, separate from the serial.",
+      "Compare the Lightning connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ],
+    "faq": [
+      {
+        "question": "Is A1938 enough to authenticate this listing?",
+        "answer": "No. A copied marking or screenshot is easy to reproduce. Ask for a live check and a return option before paying."
+      },
+      {
+        "question": "What should I compare with A1938?",
+        "answer": "Use the original family as a starting point: A2032, A2031, A1523, A1722. Check the charging arrangement separately: A1938. These are identification references, not a promise that two loose parts will pair."
+      },
+      {
+        "question": "Can I infer the side from this result?",
+        "answer": "No. Read the physical L or R marking on loose earbuds. Apple groups multiple identifiers together and this tool does not assign a side from list order."
+      }
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/109525"
+    ],
+    "a_number": "A1938",
+    "official_model_name": "Wireless Charging Case",
+    "component_type": "Charging Case",
+    "release_year": 2019,
+    "port_type": "Lightning",
+    "compatible_mate_a_numbers": [],
+    "family_numbers": [
+      "A2032",
+      "A2031",
+      "A1523",
+      "A1722"
+    ],
+    "compatible_case_a_numbers": [],
+    "incompatible_warning": "Check the exact generation before replacing a component. A matching enclosure shape alone cannot establish pairing.",
+    "where_to_find_number": "Look under the lid in good light and read the small model marking, separate from the serial.",
+    "authenticity_checks": [
+      "Look under the lid in good light and read the small model marking, separate from the serial.",
+      "Compare the Lightning connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ]
+  },
+  {
+    "path": "/airpods/a1602/",
+    "key": "a1602",
+    "cluster": "airpods",
+    "title": "A1602 • Lightning Charging Case",
+    "badge": "Model identified",
+    "summary": "A1602 identifies Lightning Charging Case. Charging Case.",
+    "spec": {
+      "Component": "Charging Case",
+      "Introduced": "2016",
+      "Connection": "Lightning",
+      "Family numbers": "A2032, A2031, A1523, A1722",
+      "Case reference": "A1602"
+    },
+    "warning": "Check the exact generation before replacing a component. A matching enclosure shape alone cannot establish pairing.",
+    "steps": [
+      "Look under the lid in good light and read the small model marking, separate from the serial.",
+      "Compare the Lightning connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ],
+    "faq": [
+      {
+        "question": "Is A1602 enough to authenticate this listing?",
+        "answer": "No. A copied marking or screenshot is easy to reproduce. Ask for a live check and a return option before paying."
+      },
+      {
+        "question": "What should I compare with A1602?",
+        "answer": "Use the original family as a starting point: A2032, A2031, A1523, A1722. Check the charging arrangement separately: A1602. These are identification references, not a promise that two loose parts will pair."
+      },
+      {
+        "question": "Can I infer the side from this result?",
+        "answer": "No. Read the physical L or R marking on loose earbuds. Apple groups multiple identifiers together and this tool does not assign a side from list order."
+      }
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/109525"
+    ],
+    "a_number": "A1602",
+    "official_model_name": "Lightning Charging Case",
+    "component_type": "Charging Case",
+    "release_year": 2016,
+    "port_type": "Lightning",
+    "compatible_mate_a_numbers": [],
+    "family_numbers": [
+      "A2032",
+      "A2031",
+      "A1523",
+      "A1722"
+    ],
+    "compatible_case_a_numbers": [],
+    "incompatible_warning": "Check the exact generation before replacing a component. A matching enclosure shape alone cannot establish pairing.",
+    "where_to_find_number": "Look under the lid in good light and read the small model marking, separate from the serial.",
+    "authenticity_checks": [
+      "Look under the lid in good light and read the small model marking, separate from the serial.",
+      "Compare the Lightning connector with the seller’s close-up. Check for debris or a loose connection before trying another cable.",
+      "Connect in person and test audio, charging and the Bluetooth information screen. Ask the owner to clear any association with their account."
+    ]
+  }
+]
